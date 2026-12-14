@@ -1,0 +1,3 @@
+/* Netlify: redirige cualquier ruta al index.html para que React Router funcione */
+/*    https://docs.netlify.com/routing/redirects/                            */
+/* /*  /index.html  200 */
